@@ -1,5 +1,9 @@
 # **DepKit**
 
+> **Retired.** DepKit is retired and no longer maintained. Existing versions remain available for compatibility. Use Composer and npm directly for dependency installation, audits and updates.
+>
+> [npm package](https://www.npmjs.com/package/@sp-packages/depkit) · Final release **v2.8.0**. The original documentation follows for reference.
+
 <p align="center"><i>_A lightweight CLI tool to efficiently manage Composer & NPM dependencies in a project._</i></p>
 
 <p align="center">
